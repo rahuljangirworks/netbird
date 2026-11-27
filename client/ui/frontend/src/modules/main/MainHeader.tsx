@@ -167,6 +167,7 @@ export const MainHeader = () => {
             <div
                 className={cn(
                     "grid shrink-0 grid-cols-3 items-center",
+                    viewMode === "default" && "mx-auto",
                     isWindows() ? "w-[364px]" : "w-[380px]",
                 )}
             >

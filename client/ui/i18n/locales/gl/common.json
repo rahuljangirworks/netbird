@@ -1,6 +1,6 @@
 {
     "tray.tooltip": {
-        "message": "NetBird"
+        "message": "Rahul VPN"
     },
     "tray.status.disconnected": {
         "message": "Desconectado"
@@ -51,7 +51,7 @@
         "message": "{count} días"
     },
     "tray.menu.open": {
-        "message": "Abrir NetBird"
+        "message": "Abrir Rahul VPN"
     },
     "tray.menu.connect": {
         "message": "Conectar"
@@ -105,19 +105,19 @@
         "message": "—"
     },
     "tray.menu.quit": {
-        "message": "Saír de NetBird"
+        "message": "Saír de Rahul VPN"
     },
     "notify.daemonOutdated.title": {
-        "message": "O servizo NetBird está desactualizado"
+        "message": "O servizo Rahul VPN está desactualizado"
     },
     "notify.daemonOutdated.body": {
-        "message": "Actualice o servizo NetBird para usar esta aplicación."
+        "message": "Actualice o servizo Rahul VPN para usar esta aplicación."
     },
     "notify.update.title": {
-        "message": "Actualización de NetBird dispoñible"
+        "message": "Actualización de Rahul VPN dispoñible"
     },
     "notify.update.body": {
-        "message": "NetBird {version} está dispoñible."
+        "message": "Rahul VPN {version} está dispoñible."
     },
     "notify.update.enforcedSuffix": {
         "message": " O seu administrador require esta actualización."
@@ -147,10 +147,10 @@
         "message": "A sesión caduca en breve"
     },
     "notify.sessionWarning.body": {
-        "message": "A súa sesión de NetBird caduca en {remaining}. Prema en Prolongar agora para renovar."
+        "message": "A súa sesión de Rahul VPN caduca en {remaining}. Prema en Prolongar agora para renovar."
     },
     "notify.sessionWarning.bodyGeneric": {
-        "message": "A súa sesión de NetBird está a punto de caducar. Prema en Prolongar agora para renovar."
+        "message": "A súa sesión de Rahul VPN está a punto de caducar. Prema en Prolongar agora para renovar."
     },
     "notify.sessionWarning.extend": {
         "message": "Prolongar agora"
@@ -159,10 +159,10 @@
         "message": "Descartar"
     },
     "notify.sessionWarning.failed": {
-        "message": "Erro ao prolongar a sesión de NetBird"
+        "message": "Erro ao prolongar a sesión de Rahul VPN"
     },
     "notify.sessionWarning.successTitle": {
-        "message": "Sesión de NetBird prolongada"
+        "message": "Sesión de Rahul VPN prolongada"
     },
     "notify.sessionWarning.successBody": {
         "message": "A súa sesión foi renovada."
@@ -174,10 +174,10 @@
         "message": "O servidor enviou unha data límite de sesión non válida. Por favor, inicie sesión de novo."
     },
     "notify.mdm.policyApplied.title": {
-        "message": "Configuración de NetBird actualizada"
+        "message": "Configuración de Rahul VPN actualizada"
     },
     "notify.mdm.policyApplied.body": {
-        "message": "A súa configuración de NetBird foi actualizada pola súa política de IT."
+        "message": "A súa configuración de Rahul VPN foi actualizada pola súa política de IT."
     },
     "common.cancel": {
         "message": "Cancelar"
@@ -225,7 +225,7 @@
         "message": "Cargando…"
     },
     "common.netbird": {
-        "message": "NetBird"
+        "message": "Rahul VPN"
     },
     "common.noResults.title": {
         "message": "Non se puido atopar ningún resultado"
@@ -237,7 +237,7 @@
         "message": "Sen conexión"
     },
     "notConnected.description": {
-        "message": "Conéctese primeiro a NetBird para ver información detallada sobre os seus peers, recursos de rede e nodos de saída."
+        "message": "Conéctese primeiro a Rahul VPN para ver información detallada sobre os seus peers, recursos de rede e nodos de saída."
     },
     "connect.status.disconnected": {
         "message": "Desconectado"
@@ -246,7 +246,7 @@
         "message": "Establecendo conexión..."
     },
     "connect.status.connected": {
-        "message": "Conectado á rede NetBird"
+        "message": "Conectado á rede Rahul VPN"
     },
     "connect.status.disconnecting": {
         "message": "Desconectando..."
@@ -351,7 +351,7 @@
         "message": "Por favor, introduza un nome de perfil, p. ex. traballo, casa"
     },
     "profile.dialog.managementHelp": {
-        "message": "Use NetBird Cloud ou o seu propio servidor."
+        "message": "Use Rahul VPN ou o seu propio servidor."
     },
     "profile.dialog.urlUnreachable": {
         "message": "Non se puido acadar este servidor. Comprobe o URL ou engada o perfil de todas formas se ten a certeza de que é correcto."
@@ -375,7 +375,7 @@
         "message": "Cambiar de perfil"
     },
     "connect.toggle.label": {
-        "message": "Alternar conexión de NetBird"
+        "message": "Alternar conexión de Rahul VPN"
     },
     "connect.localIp.label": {
         "message": "Enderezos IP locais"
@@ -471,7 +471,7 @@
         "message": "Perfís"
     },
     "settings.profiles.intro": {
-        "message": "Manteña identidades de NetBird separadas lado a lado, por exemplo contas de traballo e persoais, ou diferentes servidores de xestión. Engada, dea de baixa ou elimine perfís a continuación."
+        "message": "Manteña identidades de Rahul VPN separadas lado a lado, por exemplo contas de traballo e persoais, ou diferentes servidores de xestión. Engada, dea de baixa ou elimine perfís a continuación."
     },
     "settings.profiles.addProfile": {
         "message": "Engadir perfil"
@@ -483,7 +483,7 @@
         "message": "Sen perfís"
     },
     "settings.profiles.emptyDescription": {
-        "message": "Cree un perfil para conectarse a un servidor de xestión de NetBird."
+        "message": "Cree un perfil para conectarse a un servidor de xestión de Rahul VPN."
     },
     "settings.error.loadTitle": {
         "message": "Erro ao cargar a configuración"
@@ -543,10 +543,10 @@
         "message": "Amosar notificacións de escritorio para novas actualizacións e eventos de conexión."
     },
     "settings.general.autostart.label": {
-        "message": "Iniciar UI de NetBird ao acceder"
+        "message": "Iniciar UI de Rahul VPN ao acceder"
     },
     "settings.general.autostart.help": {
-        "message": "Inicie a interface de NetBird automaticamente cando inicie sesión. Isto afecta só á interface gráfica, non ao servizo en segundo plano."
+        "message": "Inicie a interface de Rahul VPN automaticamente cando inicie sesión. Isto afecta só á interface gráfica, non ao servizo en segundo plano."
     },
     "settings.general.autostart.errorTitle": {
         "message": "Erro ao cambiar o inicio automático"
@@ -555,13 +555,13 @@
         "message": "Manter conectado ao pechar"
     },
     "settings.general.keepConnectedOnQuit.help": {
-        "message": "Mantén a conexión de NetBird en segundo plano cando se pecha a xanela principal."
+        "message": "Mantén a conexión de Rahul VPN en segundo plano cando se pecha a xanela principal."
     },
     "settings.general.language.label": {
         "message": "Idioma da interface"
     },
     "settings.general.language.help": {
-        "message": "Escolla o idioma no que se amosa a aplicación NetBird."
+        "message": "Escolla o idioma no que se amosa a aplicación Rahul VPN."
     },
     "settings.general.language.search": {
         "message": "Buscar idioma…"
@@ -587,31 +587,31 @@
     "settings.general.management.label": {
         "message": "Servidor de xestión"
     },
-    "settings.general.management.help": {
+    "settings.general.management.help.upstream": {
         "message": "Conéctese a NetBird Cloud ou ao seu propio servidor de xestión autoaloxado. Os cambios volverán conectar o cliente."
     },
     "settings.general.management.cloud": {
-        "message": "Cloud"
+        "message": "Rahul VPN"
     },
-    "settings.general.management.selfHosted": {
+    "settings.general.management.selfHosted.upstream": {
         "message": "Autoaloxado"
     },
     "settings.general.management.urlPlaceholder": {
-        "message": "https://netbird.selfhosted.com:443"
+        "message": "https://vpn.rahuljangir.work:443"
     },
-    "settings.general.management.urlError": {
+    "settings.general.management.urlError.upstream": {
         "message": "Por favor, introduza un URL válido, p. ex. https://netbird.selfhosted.com:443"
     },
     "settings.general.management.urlUnreachable": {
         "message": "Non se puido acadar este servidor. Comprobe o URL ou garde de todas formas se ten a certeza de que é correcto."
     },
-    "settings.general.management.switchCloudTitle": {
+    "settings.general.management.switchCloudTitle.upstream": {
         "message": "Cambiar a NetBird Cloud?"
     },
-    "settings.general.management.switchCloudMessage": {
+    "settings.general.management.switchCloudMessage.upstream": {
         "message": "Isto desconecta o seu servidor autoaloxado.\nPode que teña que iniciar sesión de novo."
     },
-    "settings.general.management.switchCloudConfirm": {
+    "settings.general.management.switchCloudConfirm.upstream": {
         "message": "Cambiar a Cloud"
     },
     "settings.network.section.connectivity": {
@@ -630,7 +630,7 @@
         "message": "Activar DNS"
     },
     "settings.network.dns.help": {
-        "message": "Aplica a configuración DNS xestionada por NetBird ao resolutor do sistema."
+        "message": "Aplica a configuración DNS xestionada por Rahul VPN ao resolutor do sistema."
     },
     "settings.network.clientRoutes.label": {
         "message": "Activar rutas de cliente"
@@ -648,7 +648,7 @@
         "message": "Activar IPv6"
     },
     "settings.network.ipv6.help": {
-        "message": "Use o enderezamento IPv6 para a rede superposta de NetBird."
+        "message": "Use o enderezamento IPv6 para a rede superposta de Rahul VPN."
     },
     "settings.security.section.firewall": {
         "message": "Cortafogos"
@@ -693,7 +693,7 @@
         "message": "Activar servidor SSH"
     },
     "settings.ssh.server.help": {
-        "message": "Executa o servidor SSH de NetBird neste equipo para que outros peers poidan conectarse a el."
+        "message": "Executa o servidor SSH de Rahul VPN neste equipo para que outros peers poidan conectarse a el."
     },
     "settings.ssh.root.label": {
         "message": "Permitir inicio de sesión de root"
@@ -777,7 +777,7 @@
         "message": "Anonimizar información confidencial"
     },
     "settings.troubleshooting.anonymize.help": {
-        "message": "Oculta enderezos IP públicos e dominios que non sexan de NetBird nos rexistros."
+        "message": "Oculta enderezos IP públicos e dominios que non sexan de Rahul VPN nos rexistros."
     },
     "settings.troubleshooting.anonymize.info": {
         "message": "O nivel predeterminado mantén lexibles os enderezos IPv4 internos e os nomes dos peers para o soporte. O nivel estrito anonimiza ademais os enderezos IP privados (RFC 1918), CGNAT e de ligazón local, os nomes dos peers e as chaves públicas de WireGuard. Os valores recorrentes asígnanse ao mesmo marcador, polo que os peers seguen sendo distinguibles. Use Estrito cando comparta o paquete fóra da súa organización."
@@ -798,10 +798,10 @@
         "message": "Inclúe SO, kernel, interfaces de rede e táboas de encamiñamento."
     },
     "settings.troubleshooting.upload.label": {
-        "message": "Subir paquete aos servidores de NetBird"
+        "message": "Subir paquete aos servidores de Rahul VPN"
     },
     "settings.troubleshooting.upload.help": {
-        "message": "Devolve unha chave de subida para compartir co soporte de NetBird."
+        "message": "Devolve unha chave de subida para compartir co soporte de Rahul VPN."
     },
     "settings.troubleshooting.trace.label": {
         "message": "Activar rexistros de traza"
@@ -834,7 +834,7 @@
         "message": "Crear paquete"
     },
     "settings.troubleshooting.progress.description": {
-        "message": "Recompilando rexistros, detalles do sistema e estado de conexión. Isto adoita levar un momento. Pode seguir usando NetBird ou pechar a Configuración mentres remata."
+        "message": "Recompilando rexistros, detalles do sistema e estado de conexión. Isto adoita levar un momento. Pode seguir usando Rahul VPN ou pechar a Configuración mentres remata."
     },
     "settings.troubleshooting.cancelling": {
         "message": "Cancelando…"
@@ -846,9 +846,9 @@
         "message": "Paquete gardado"
     },
     "settings.troubleshooting.done.uploadedDescription": {
-        "message": "Comparta a chave de subida de abaixo co <docs>soporte de NetBird</docs>. Tamén se gardou unha copia local no seu dispositivo."
+        "message": "Comparta a chave de subida de abaixo co <docs>soporte de Rahul VPN</docs>. Tamén se gardou unha copia local no seu dispositivo."
     },
-    "settings.troubleshooting.done.savedDescription": {
+    "settings.troubleshooting.done.savedDescription.upstream": {
         "message": "O seu paquete de depuración gardouse localmente."
     },
     "settings.troubleshooting.done.copyKey": {
@@ -867,7 +867,7 @@
         "message": "Erro na subida. O paquete aínda está gardado localmente."
     },
     "settings.troubleshooting.stage.reconnecting": {
-        "message": "Reconectando NetBird…"
+        "message": "Reconectando Rahul VPN…"
     },
     "settings.troubleshooting.stage.capturing": {
         "message": "Capturando rexistros de depuración"
@@ -876,7 +876,7 @@
         "message": "Xerando paquete de depuración…"
     },
     "settings.troubleshooting.stage.uploading": {
-        "message": "Subindo a NetBird…"
+        "message": "Subindo a Rahul VPN…"
     },
     "settings.troubleshooting.stage.cancelling": {
         "message": "Cancelando…"
@@ -1059,22 +1059,22 @@
         "message": "Actualizando"
     },
     "window.title.welcome": {
-        "message": "Benvido a NetBird"
+        "message": "Benvido a Rahul VPN"
     },
     "window.title.error": {
         "message": "Erro"
     },
     "welcome.title": {
-        "message": "Busque NetBird na súa área de notificación"
+        "message": "Busque Rahul VPN na súa área de notificación"
     },
     "welcome.titleMac": {
-        "message": "Busque NetBird na súa barra de menú"
+        "message": "Busque Rahul VPN na súa barra de menú"
     },
     "welcome.description": {
-        "message": "NetBird reside na súa área de notificación. Faga clic na icona para conectar, cambiar de perfil ou abrir a configuración."
+        "message": "Rahul VPN reside na súa área de notificación. Faga clic na icona para conectar, cambiar de perfil ou abrir a configuración."
     },
     "welcome.descriptionMac": {
-        "message": "NetBird reside na súa barra de menú. Faga clic na icona para conectar, cambiar de perfil ou abrir a configuración."
+        "message": "Rahul VPN reside na súa barra de menú. Faga clic na icona para conectar, cambiar de perfil ou abrir a configuración."
     },
     "welcome.continue": {
         "message": "Continuar"
@@ -1083,18 +1083,18 @@
         "message": "Volver"
     },
     "welcome.management.title": {
-        "message": "Configurar NetBird"
+        "message": "Configurar Rahul VPN"
     },
-    "welcome.management.description": {
+    "welcome.management.description.upstream": {
         "message": "Faga clic en Continuar para comezar, ou escolla Autoaloxado se ten o seu propio servidor de NetBird."
     },
     "welcome.management.cloud.title": {
-        "message": "NetBird Cloud"
+        "message": "Rahul VPN"
     },
-    "welcome.management.cloud.description": {
+    "welcome.management.cloud.description.upstream": {
         "message": "Use o noso servizo aloxado. Sen necesidade de configuración."
     },
-    "welcome.management.selfHosted.title": {
+    "welcome.management.selfHosted.title.upstream": {
         "message": "Autoaloxado"
     },
     "welcome.management.selfHosted.description": {
@@ -1104,7 +1104,7 @@
         "message": "URL do servidor de xestión"
     },
     "welcome.management.urlPlaceholder": {
-        "message": "https://netbird.selfhosted.com:443"
+        "message": "https://vpn.rahuljangir.work:443"
     },
     "welcome.management.urlInvalid": {
         "message": "Por favor, introduza un URL válido, p. ex. https://netbird.selfhosted.com:443"
@@ -1185,10 +1185,10 @@
         "message": "Dominio"
     },
     "peers.details.netbirdIp": {
-        "message": "IP de NetBird"
+        "message": "IP de Rahul VPN"
     },
     "peers.details.netbirdIpv6": {
-        "message": "IPv6 de NetBird"
+        "message": "IPv6 de Rahul VPN"
     },
     "peers.details.publicKey": {
         "message": "Chave pública"
@@ -1323,7 +1323,7 @@
         "message": "Desconectar"
     },
     "daemon.unavailable.title": {
-        "message": "O servizo NetBird non está en execución"
+        "message": "O servizo Rahul VPN non está en execución"
     },
     "daemon.unavailable.description": {
         "message": "A aplicación volverá conectar automaticamente cando o servizo estea en execución."
@@ -1332,10 +1332,10 @@
         "message": "Documentación"
     },
     "daemon.outdated.title": {
-        "message": "O cliente NetBird está desactualizado"
+        "message": "O cliente Rahul VPN está desactualizado"
     },
     "daemon.outdated.description": {
-        "message": "A nova GUI non é compatible co cliente NetBird máis antigo. Actualice o seu cliente para usar a nova aplicación."
+        "message": "A nova GUI non é compatible co cliente Rahul VPN máis antigo. Actualice o seu cliente para usar a nova aplicación."
     },
     "daemon.outdated.download": {
         "message": "Descargar a última versión"
@@ -1359,7 +1359,7 @@
         "message": "O inicio de sesión foi rexeitado polo servidor."
     },
     "error.daemon_unreachable": {
-        "message": "O daemon de NetBird non responde. Por favor, comprobe que o servizo está en execución."
+        "message": "O daemon de Rahul VPN non responde. Por favor, comprobe que o servizo está en execución."
     },
     "error.settings_locked": {
         "message": "A configuración non se pode cambiar neste dispositivo: un administrador bloqueouna."
@@ -1371,7 +1371,7 @@
         "message": "A operación fallou."
     },
     "error.elevation_unavailable": {
-        "message": "NetBird non puido solicitar a este sistema os privilexios que o cambio require. Execute isto no seu lugar:"
+        "message": "Rahul VPN non puido solicitar a este sistema os privilexios que o cambio require. Execute isto no seu lugar:"
     },
     "error.elevation_failed": {
         "message": "O cambio non se puido aplicar con privilexios elevados. Execute isto no seu lugar:"

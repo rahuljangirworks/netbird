@@ -7,10 +7,10 @@ import { DialogHeading } from "@/components/dialog/DialogHeading";
 import { Input } from "@/components/inputs/Input";
 import { ManagementServerSwitch } from "@/components/ManagementServerSwitch";
 import {
-    CLOUD_MANAGEMENT_URL,
+    RAHUL_VPN_SERVER,
     ManagementMode,
     checkManagementUrlReachable,
-    isNetbirdCloud,
+    isDefaultManagement,
     isValidManagementUrl,
     normalizeManagementUrl,
 } from "@/hooks/useManagementUrl";
@@ -27,9 +27,9 @@ export function WelcomeStepManagement({
     onContinue,
 }: Readonly<WelcomeStepManagementProps>) {
     const { t } = useTranslation();
-    const startsCloud = isNetbirdCloud(initialUrl);
+    const startsCloud = isDefaultManagement(initialUrl);
     const [mode, setMode] = useState<ManagementMode>(
-        startsCloud ? ManagementMode.Cloud : ManagementMode.SelfHosted,
+        startsCloud ? ManagementMode.RahulVpn : ManagementMode.SelfHosted,
     );
     const [url, setUrl] = useState(startsCloud ? "" : initialUrl);
     const [syntaxError, setSyntaxError] = useState<string | null>(null);
@@ -37,7 +37,7 @@ export function WelcomeStepManagement({
     const [checking, setChecking] = useState(false);
 
     const trimmedUrl = url.trim();
-    const syntaxValid = mode === ManagementMode.Cloud || isValidManagementUrl(trimmedUrl);
+    const syntaxValid = mode === ManagementMode.RahulVpn || isValidManagementUrl(trimmedUrl);
     const inputRef = useRef<HTMLInputElement | null>(null);
     const initialMountRef = useRef(true);
     const initialSelfHostedRef = useRef(!startsCloud);
@@ -62,8 +62,8 @@ export function WelcomeStepManagement({
             return;
         }
         const target =
-            mode === ManagementMode.Cloud
-                ? CLOUD_MANAGEMENT_URL
+            mode === ManagementMode.RahulVpn
+                ? RAHUL_VPN_SERVER
                 : normalizeManagementUrl(trimmedUrl);
         if (mode === ManagementMode.SelfHosted && !unreachable) {
             setChecking(true);

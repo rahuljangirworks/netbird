@@ -1,6 +1,6 @@
 {
     "tray.tooltip": {
-        "message": "NetBird"
+        "message": "Rahul VPN"
     },
     "tray.status.disconnected": {
         "message": "Lecsatlakozva"
@@ -51,7 +51,7 @@
         "message": "{count} nap"
     },
     "tray.menu.open": {
-        "message": "NetBird megnyitása"
+        "message": "Rahul VPN megnyitása"
     },
     "tray.menu.connect": {
         "message": "Csatlakozás"
@@ -105,19 +105,19 @@
         "message": "—"
     },
     "tray.menu.quit": {
-        "message": "NetBird bezárása"
+        "message": "Rahul VPN bezárása"
     },
     "notify.daemonOutdated.title": {
-        "message": "A NetBird szolgáltatás elavult"
+        "message": "A Rahul VPN szolgáltatás elavult"
     },
     "notify.daemonOutdated.body": {
-        "message": "Frissítsd a NetBird szolgáltatást az alkalmazás használatához."
+        "message": "Frissítsd a Rahul VPN szolgáltatást az alkalmazás használatához."
     },
     "notify.update.title": {
-        "message": "NetBird frissítés elérhető"
+        "message": "Rahul VPN frissítés elérhető"
     },
     "notify.update.body": {
-        "message": "Elérhető a NetBird {version}."
+        "message": "Elérhető a Rahul VPN {version}."
     },
     "notify.update.enforcedSuffix": {
         "message": " A rendszergazda kötelezővé tette ezt a frissítést."
@@ -138,19 +138,19 @@
         "message": "Az Exit Node frissítése sikertelen: {name}"
     },
     "notify.sessionExpired.title": {
-        "message": "NetBird munkamenet lejárt"
+        "message": "Rahul VPN munkamenet lejárt"
     },
     "notify.sessionExpired.body": {
-        "message": "A NetBird munkamenet lejárt. Kérjük, jelentkezzen be újra."
+        "message": "A Rahul VPN munkamenet lejárt. Kérjük, jelentkezzen be újra."
     },
     "notify.sessionWarning.title": {
         "message": "Munkamenet hamarosan lejár"
     },
     "notify.sessionWarning.body": {
-        "message": "A NetBird munkamenet {remaining} múlva lejár. Kattintson a Meghosszabbítás gombra a megújításhoz."
+        "message": "A Rahul VPN munkamenet {remaining} múlva lejár. Kattintson a Meghosszabbítás gombra a megújításhoz."
     },
     "notify.sessionWarning.bodyGeneric": {
-        "message": "A NetBird munkamenet hamarosan lejár. Kattintson a Meghosszabbítás gombra a megújításhoz."
+        "message": "A Rahul VPN munkamenet hamarosan lejár. Kattintson a Meghosszabbítás gombra a megújításhoz."
     },
     "notify.sessionWarning.extend": {
         "message": "Meghosszabbítás"
@@ -159,10 +159,10 @@
         "message": "Elvetés"
     },
     "notify.sessionWarning.failed": {
-        "message": "A NetBird munkamenet meghosszabbítása sikertelen"
+        "message": "A Rahul VPN munkamenet meghosszabbítása sikertelen"
     },
     "notify.sessionWarning.successTitle": {
-        "message": "NetBird munkamenet meghosszabbítva"
+        "message": "Rahul VPN munkamenet meghosszabbítva"
     },
     "notify.sessionWarning.successBody": {
         "message": "A munkamenet frissítve."
@@ -174,10 +174,10 @@
         "message": "A szerver érvénytelen munkamenet-határidőt küldött. Kérjük, jelentkezzen be újra."
     },
     "notify.mdm.policyApplied.title": {
-        "message": "NetBird beállítások frissítve"
+        "message": "Rahul VPN beállítások frissítve"
     },
     "notify.mdm.policyApplied.body": {
-        "message": "A NetBird konfigurációt az IT-szabályzat frissítette."
+        "message": "A Rahul VPN konfigurációt az IT-szabályzat frissítette."
     },
     "common.cancel": {
         "message": "Mégse"
@@ -225,7 +225,7 @@
         "message": "Betöltés…"
     },
     "common.netbird": {
-        "message": "NetBird"
+        "message": "Rahul VPN"
     },
     "common.noResults.title": {
         "message": "Nincs találat"
@@ -237,7 +237,7 @@
         "message": "Lecsatlakozva"
     },
     "notConnected.description": {
-        "message": "Csatlakozzon először a NetBirdhöz, hogy részletes információkat láthasson a Peerekről, a hálózati erőforrásokról és az Exit Node-okról."
+        "message": "Csatlakozzon először a Rahul VPNhöz, hogy részletes információkat láthasson a Peerekről, a hálózati erőforrásokról és az Exit Node-okról."
     },
     "connect.status.disconnected": {
         "message": "Lecsatlakozva"
@@ -351,7 +351,7 @@
         "message": "Adjon meg egy profilnevet, pl. Munka, Otthon"
     },
     "profile.dialog.managementHelp": {
-        "message": "NetBird Cloud vagy saját kiszolgáló."
+        "message": "Rahul VPN vagy saját kiszolgáló."
     },
     "profile.dialog.urlUnreachable": {
         "message": "A szerver nem érhető el. Ellenőrizze az URL-t, vagy adja hozzá a profilt, ha biztos benne, hogy helyes."
@@ -375,7 +375,7 @@
         "message": "Profilváltás"
     },
     "connect.toggle.label": {
-        "message": "NetBird-kapcsolat be/ki"
+        "message": "Rahul VPN-kapcsolat be/ki"
     },
     "connect.localIp.label": {
         "message": "Helyi IP-címek"
@@ -471,7 +471,7 @@
         "message": "Profilok"
     },
     "settings.profiles.intro": {
-        "message": "Kezeljen több NetBird-profilt párhuzamosan, például munkahelyi és személyes fiókokat, vagy különböző felügyeleti szervereket. Lent hozzáadhat, leválaszthat vagy törölhet profilokat."
+        "message": "Kezeljen több Rahul VPN-profilt párhuzamosan, például munkahelyi és személyes fiókokat, vagy különböző felügyeleti szervereket. Lent hozzáadhat, leválaszthat vagy törölhet profilokat."
     },
     "settings.profiles.addProfile": {
         "message": "Profil hozzáadása"
@@ -483,7 +483,7 @@
         "message": "Nincsenek profilok"
     },
     "settings.profiles.emptyDescription": {
-        "message": "Hozzon létre egy profilt a NetBird felügyeleti szerverhez való csatlakozáshoz."
+        "message": "Hozzon létre egy profilt a Rahul VPN felügyeleti szerverhez való csatlakozáshoz."
     },
     "settings.error.loadTitle": {
         "message": "Beállítások betöltése sikertelen"
@@ -543,10 +543,10 @@
         "message": "Asztali értesítések megjelenítése új frissítésekről és kapcsolati eseményekről."
     },
     "settings.general.autostart.label": {
-        "message": "NetBird UI indítása bejelentkezéskor"
+        "message": "Rahul VPN UI indítása bejelentkezéskor"
     },
     "settings.general.autostart.help": {
-        "message": "A NetBird felület automatikus indítása bejelentkezéskor. Ez csak a grafikus felületet érinti, a háttérszolgáltatást nem."
+        "message": "A Rahul VPN felület automatikus indítása bejelentkezéskor. Ez csak a grafikus felületet érinti, a háttérszolgáltatást nem."
     },
     "settings.general.autostart.errorTitle": {
         "message": "Az automatikus indítás módosítása sikertelen"
@@ -555,13 +555,13 @@
         "message": "Kapcsolat megtartása kilépéskor"
     },
     "settings.general.keepConnectedOnQuit.help": {
-        "message": "A kapcsolat a háttérben megmarad, miután bezárod a NetBirdöt. Csak akkor szakad meg, ha te magad bontod."
+        "message": "A kapcsolat a háttérben megmarad, miután bezárod a Rahul VPNöt. Csak akkor szakad meg, ha te magad bontod."
     },
     "settings.general.language.label": {
         "message": "Megjelenítési nyelv"
     },
     "settings.general.language.help": {
-        "message": "Válassza ki a NetBird felület nyelvét."
+        "message": "Válassza ki a Rahul VPN felület nyelvét."
     },
     "settings.general.language.search": {
         "message": "Nyelv keresése…"
@@ -587,31 +587,31 @@
     "settings.general.management.label": {
         "message": "Felügyeleti szerver"
     },
-    "settings.general.management.help": {
+    "settings.general.management.help.upstream": {
         "message": "Csatlakozás a NetBird Cloudhoz vagy saját üzemeltetésű felügyeleti szerverhez. A módosítások újracsatlakozást váltanak ki."
     },
     "settings.general.management.cloud": {
-        "message": "Felhő"
+        "message": "Rahul VPN"
     },
-    "settings.general.management.selfHosted": {
+    "settings.general.management.selfHosted.upstream": {
         "message": "Saját üzemeltetésű"
     },
     "settings.general.management.urlPlaceholder": {
-        "message": "https://netbird.selfhosted.com:443"
+        "message": "https://vpn.rahuljangir.work:443"
     },
-    "settings.general.management.urlError": {
+    "settings.general.management.urlError.upstream": {
         "message": "Adjon meg egy érvényes URL-t, pl. https://netbird.selfhosted.com:443"
     },
     "settings.general.management.urlUnreachable": {
         "message": "A szerver nem érhető el. Ellenőrizze az URL-t, vagy mentse el, ha biztos benne, hogy helyes."
     },
-    "settings.general.management.switchCloudTitle": {
+    "settings.general.management.switchCloudTitle.upstream": {
         "message": "Átváltás a NetBird Cloudra?"
     },
-    "settings.general.management.switchCloudMessage": {
+    "settings.general.management.switchCloudMessage.upstream": {
         "message": "Ez leválasztja a saját üzemeltetésű kiszolgálót.\nLehet, hogy újra be kell jelentkeznie."
     },
-    "settings.general.management.switchCloudConfirm": {
+    "settings.general.management.switchCloudConfirm.upstream": {
         "message": "Váltás a felhőre"
     },
     "settings.network.section.connectivity": {
@@ -630,7 +630,7 @@
         "message": "DNS engedélyezése"
     },
     "settings.network.dns.help": {
-        "message": "A NetBird által kezelt DNS-beállítások alkalmazása a gazda DNS-feloldójára."
+        "message": "A Rahul VPN által kezelt DNS-beállítások alkalmazása a gazda DNS-feloldójára."
     },
     "settings.network.clientRoutes.label": {
         "message": "Kliens útvonalak engedélyezése"
@@ -648,7 +648,7 @@
         "message": "IPv6 engedélyezése"
     },
     "settings.network.ipv6.help": {
-        "message": "IPv6-címzés használata a NetBird overlay hálózathoz."
+        "message": "IPv6-címzés használata a Rahul VPN overlay hálózathoz."
     },
     "settings.security.section.firewall": {
         "message": "Tűzfal"
@@ -798,10 +798,10 @@
         "message": "Tartalmazza az OS-t, a kernelt, a hálózati interfészeket és az útválasztási táblákat."
     },
     "settings.troubleshooting.upload.label": {
-        "message": "Csomag feltöltése a NetBird szerverekre"
+        "message": "Csomag feltöltése a Rahul VPN szerverekre"
     },
     "settings.troubleshooting.upload.help": {
-        "message": "Egy feltöltési kulcsot ad vissza, amelyet megoszthat a NetBird támogatással."
+        "message": "Egy feltöltési kulcsot ad vissza, amelyet megoszthat a Rahul VPN támogatással."
     },
     "settings.troubleshooting.trace.label": {
         "message": "Trace naplók engedélyezése"
@@ -846,9 +846,9 @@
         "message": "Csomag elmentve"
     },
     "settings.troubleshooting.done.uploadedDescription": {
-        "message": "Ossza meg az alábbi feltöltési kulcsot a <docs>NetBird támogatással</docs>. A helyi másolat is elmentve van az eszközén."
+        "message": "Ossza meg az alábbi feltöltési kulcsot a <docs>Rahul VPN támogatással</docs>. A helyi másolat is elmentve van az eszközén."
     },
-    "settings.troubleshooting.done.savedDescription": {
+    "settings.troubleshooting.done.savedDescription.upstream": {
         "message": "A hibakeresési csomag helyileg elmentve."
     },
     "settings.troubleshooting.done.copyKey": {
@@ -867,7 +867,7 @@
         "message": "Feltöltés sikertelen. A csomag továbbra is el van mentve helyileg."
     },
     "settings.troubleshooting.stage.reconnecting": {
-        "message": "NetBird újracsatlakoztatása…"
+        "message": "Rahul VPN újracsatlakoztatása…"
     },
     "settings.troubleshooting.stage.capturing": {
         "message": "Hibakeresési naplók rögzítése"
@@ -876,7 +876,7 @@
         "message": "Hibakeresési csomag generálása…"
     },
     "settings.troubleshooting.stage.uploading": {
-        "message": "Feltöltés a NetBirdhöz…"
+        "message": "Feltöltés a Rahul VPNhöz…"
     },
     "settings.troubleshooting.stage.cancelling": {
         "message": "Megszakítás…"
@@ -1059,22 +1059,22 @@
         "message": "Frissítés"
     },
     "window.title.welcome": {
-        "message": "Üdvözli a NetBird"
+        "message": "Üdvözli a Rahul VPN"
     },
     "window.title.error": {
         "message": "Hiba"
     },
     "welcome.title": {
-        "message": "Keresse a NetBirdöt a tálcán"
+        "message": "Keresse a Rahul VPNöt a tálcán"
     },
     "welcome.titleMac": {
-        "message": "Keresse a NetBirdöt a menüsorban"
+        "message": "Keresse a Rahul VPNöt a menüsorban"
     },
     "welcome.description": {
-        "message": "A NetBird a tálcán fut. Kattintson az ikonra a csatlakozáshoz, profilváltáshoz vagy a beállítások megnyitásához."
+        "message": "A Rahul VPN a tálcán fut. Kattintson az ikonra a csatlakozáshoz, profilváltáshoz vagy a beállítások megnyitásához."
     },
     "welcome.descriptionMac": {
-        "message": "A NetBird a menüsorban fut. Kattintson az ikonra a csatlakozáshoz, profilváltáshoz vagy a beállítások megnyitásához."
+        "message": "A Rahul VPN a menüsorban fut. Kattintson az ikonra a csatlakozáshoz, profilváltáshoz vagy a beállítások megnyitásához."
     },
     "welcome.continue": {
         "message": "Folytatás"
@@ -1083,18 +1083,18 @@
         "message": "Vissza"
     },
     "welcome.management.title": {
-        "message": "NetBird beállítása"
+        "message": "Rahul VPN beállítása"
     },
-    "welcome.management.description": {
+    "welcome.management.description.upstream": {
         "message": "Kattintson a Folytatás gombra a kezdéshez, vagy válassza a „Saját üzemeltetésű” lehetőséget, ha saját NetBird-szervere van."
     },
     "welcome.management.cloud.title": {
-        "message": "NetBird Cloud"
+        "message": "Rahul VPN"
     },
-    "welcome.management.cloud.description": {
+    "welcome.management.cloud.description.upstream": {
         "message": "Használja az általunk üzemeltetett szolgáltatást. Nincs szükség beállításra."
     },
-    "welcome.management.selfHosted.title": {
+    "welcome.management.selfHosted.title.upstream": {
         "message": "Saját üzemeltetésű"
     },
     "welcome.management.selfHosted.description": {
@@ -1104,7 +1104,7 @@
         "message": "Felügyeleti szerver URL"
     },
     "welcome.management.urlPlaceholder": {
-        "message": "https://netbird.selfhosted.com:443"
+        "message": "https://vpn.rahuljangir.work:443"
     },
     "welcome.management.urlInvalid": {
         "message": "Adjon meg egy érvényes URL-t, pl. https://netbird.selfhosted.com:443"
@@ -1185,10 +1185,10 @@
         "message": "Domain"
     },
     "peers.details.netbirdIp": {
-        "message": "NetBird IP"
+        "message": "Rahul VPN IP"
     },
     "peers.details.netbirdIpv6": {
-        "message": "NetBird IPv6"
+        "message": "Rahul VPN IPv6"
     },
     "peers.details.publicKey": {
         "message": "Nyilvános kulcs"
@@ -1323,7 +1323,7 @@
         "message": "Bontás"
     },
     "daemon.unavailable.title": {
-        "message": "A NetBird szolgáltatás nem fut"
+        "message": "A Rahul VPN szolgáltatás nem fut"
     },
     "daemon.unavailable.description": {
         "message": "Az alkalmazás automatikusan újracsatlakozik, amint a szolgáltatás újra elérhető."
@@ -1332,7 +1332,7 @@
         "message": "Dokumentáció"
     },
     "daemon.outdated.title": {
-        "message": "A NetBird Kliens elavult"
+        "message": "A Rahul VPN Kliens elavult"
     },
     "daemon.outdated.description": {
         "message": "Az új GUI nem kompatibilis a régebbi klienseddel. Frissítsd a klienst az új alkalmazás használatához."
@@ -1359,7 +1359,7 @@
         "message": "A szerver elutasította a bejelentkezést."
     },
     "error.daemon_unreachable": {
-        "message": "A NetBird szolgáltatás nem válaszol. Kérjük, ellenőrizze, hogy fut-e a szolgáltatás."
+        "message": "A Rahul VPN szolgáltatás nem válaszol. Kérjük, ellenőrizze, hogy fut-e a szolgáltatás."
     },
     "error.settings_locked": {
         "message": "A beállítások ezen az eszközön nem módosíthatók: egy rendszergazda zárolta őket."
@@ -1371,7 +1371,7 @@
         "message": "A művelet meghiúsult."
     },
     "error.elevation_unavailable": {
-        "message": "A NetBird nem tudta bekérni a rendszertől a szükséges jogosultságokat. Futtassa inkább ezt:"
+        "message": "A Rahul VPN nem tudta bekérni a rendszertől a szükséges jogosultságokat. Futtassa inkább ezt:"
     },
     "error.elevation_failed": {
         "message": "A módosítást emelt szintű jogosultságokkal sem sikerült alkalmazni. Futtassa inkább ezt:"
@@ -1416,12 +1416,12 @@
         "message": "Nincs hozzáférés"
     },
     "daemon.accessDenied.title": {
-        "message": "Nincs hozzáférés a NetBird szolgáltatáshoz"
+        "message": "Nincs hozzáférés a Rahul VPN szolgáltatáshoz"
     },
     "daemon.accessDenied.description": {
-        "message": "A rendszergazda ezen az eszközön kiválasztott felhasználókra vagy csoportokra korlátozta a NetBird szolgáltatást, és az Ön fiókja nincs köztük. A hozzáférésért forduljon a rendszergazdához."
+        "message": "A rendszergazda ezen az eszközön kiválasztott felhasználókra vagy csoportokra korlátozta a Rahul VPN szolgáltatást, és az Ön fiókja nincs köztük. A hozzáférésért forduljon a rendszergazdához."
     },
     "error.daemon_access_denied": {
-        "message": "Az Ön fiókja nem használhatja a NetBird szolgáltatást ezen az eszközön. A hozzáférésért forduljon a rendszergazdához."
+        "message": "Az Ön fiókja nem használhatja a Rahul VPN szolgáltatást ezen az eszközön. A hozzáférésért forduljon a rendszergazdához."
     }
 }

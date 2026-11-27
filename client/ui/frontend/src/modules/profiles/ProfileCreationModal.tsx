@@ -8,7 +8,8 @@ import { Label } from "@/components/typography/Label";
 import { HelpText } from "@/components/typography/HelpText";
 import { ManagementServerSwitch } from "@/components/ManagementServerSwitch";
 import {
-    CLOUD_MANAGEMENT_URL,
+    RAHUL_VPN_SERVER,
+    isDefaultManagement,
     ManagementMode,
     checkManagementUrlReachable,
     isValidManagementUrl,
@@ -38,15 +39,15 @@ export const ProfileCreationModal = ({ open, onOpenChange, onSubmit, initial }: 
     const urlId = useId();
     const isEdit = !!initial;
     const initialModeFromUrl = (u: string): ManagementMode =>
-        u && u !== CLOUD_MANAGEMENT_URL ? ManagementMode.SelfHosted : ManagementMode.Cloud;
-    const initialSelfHostedUrl = (u: string): string => (u && u !== CLOUD_MANAGEMENT_URL ? u : "");
+        isDefaultManagement(u) ? ManagementMode.RahulVpn : ManagementMode.SelfHosted;
+    const initialSelfHostedUrl = (u: string): string => (isDefaultManagement(u) ? "" : u);
 
     const [name, setName] = useState(initial?.name ?? "");
     const [nameError, setNameError] = useState<string | null>(null);
     const nameRef = useRef<HTMLInputElement>(null);
 
     const [mode, setMode] = useState<ManagementMode>(
-        initial ? initialModeFromUrl(initial.managementUrl) : ManagementMode.Cloud,
+        initial ? initialModeFromUrl(initial.managementUrl) : ManagementMode.RahulVpn,
     );
     const [url, setUrl] = useState(initial ? initialSelfHostedUrl(initial.managementUrl) : "");
     const [urlError, setUrlError] = useState<string | null>(null);
@@ -57,7 +58,7 @@ export const ProfileCreationModal = ({ open, onOpenChange, onSubmit, initial }: 
     useEffect(() => {
         if (open) {
             setName(initial?.name ?? "");
-            setMode(initial ? initialModeFromUrl(initial.managementUrl) : ManagementMode.Cloud);
+            setMode(initial ? initialModeFromUrl(initial.managementUrl) : ManagementMode.RahulVpn);
             setUrl(initial ? initialSelfHostedUrl(initial.managementUrl) : "");
             setNameError(null);
             setUrlError(null);
@@ -67,7 +68,7 @@ export const ProfileCreationModal = ({ open, onOpenChange, onSubmit, initial }: 
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [open, initial?.name, initial?.managementUrl]);
 
-    const initialModeRef = useRef<ManagementMode>(ManagementMode.Cloud);
+    const initialModeRef = useRef<ManagementMode>(ManagementMode.RahulVpn);
     useEffect(() => {
         if (!open) return;
         initialModeRef.current = mode;
@@ -97,8 +98,8 @@ export const ProfileCreationModal = ({ open, onOpenChange, onSubmit, initial }: 
         if (managedManagementUrl) {
             return { url: managedManagementUrl, needsReachCheck: false };
         }
-        if (mode === ManagementMode.Cloud) {
-            return { url: CLOUD_MANAGEMENT_URL, needsReachCheck: false };
+        if (mode === ManagementMode.RahulVpn) {
+            return { url: RAHUL_VPN_SERVER, needsReachCheck: false };
         }
         const trimmed = url.trim();
         if (!trimmed || !isValidManagementUrl(trimmed)) {

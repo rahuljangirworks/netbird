@@ -1,10 +1,11 @@
+import { RAHUL_VPN_DOCS } from "@/lib/rahulVpn";
 import { useTranslation } from "react-i18next";
 import { AlertCircleIcon, BookText } from "lucide-react";
 import { Browser } from "@wailsio/runtime";
 import { Button } from "@/components/buttons/Button";
 import { useStatus } from "@/contexts/StatusContext.tsx";
 
-const DOCS_URL = "https://docs.netbird.io/how-to/installation";
+const DOCS_URL = RAHUL_VPN_DOCS;
 
 function openUrl(url: string) {
     Browser.OpenURL(url).catch(() => globalThis.open(url, "_blank"));

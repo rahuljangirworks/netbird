@@ -12,6 +12,8 @@ import (
 	"fmt"
 	"os"
 	"path/filepath"
+	"regexp"
+	"strings"
 	"sync"
 
 	log "github.com/sirupsen/logrus"
@@ -74,6 +76,7 @@ func (t Theme) IsValid() bool {
 
 // UIPreferences is rewritten in full on every change; there are no partial updates.
 type UIPreferences struct {
+	DeviceName string `json:"deviceName,omitempty"`
 	Language            i18n.LanguageCode `json:"language"`
 	ViewMode            ViewMode          `json:"viewMode"`
 	Theme               Theme             `json:"theme"`
@@ -244,6 +247,33 @@ func (s *Store) SetKeepConnectedOnQuit(keep bool) error {
 	}
 	next := s.current
 	next.KeepConnectedOnQuit = keep
+	if err := s.persistLocked(next); err != nil {
+		s.mu.Unlock()
+		return fmt.Errorf("persist preferences: %w", err)
+	}
+	s.current = next
+	s.mu.Unlock()
+
+	s.broadcast(next)
+	return nil
+}
+
+var deviceNamePattern = regexp.MustCompile(`^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$`)
+
+// SetDeviceName stores the name advertised when signing in through the desktop.
+func (s *Store) SetDeviceName(name string) error {
+	name = strings.ToLower(strings.TrimSpace(name))
+	if name != "" && !deviceNamePattern.MatchString(name) {
+		return errors.New("use 1–63 letters, digits, or hyphens, starting and ending with a letter or digit")
+	}
+
+	s.mu.Lock()
+	next := s.current
+	if next.DeviceName == name {
+		s.mu.Unlock()
+		return nil
+	}
+	next.DeviceName = name
 	if err := s.persistLocked(next); err != nil {
 		s.mu.Unlock()
 		return fmt.Errorf("persist preferences: %w", err)

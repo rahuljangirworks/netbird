@@ -1,5 +1,5 @@
 import { Events } from "@wailsio/runtime";
-import { Connection, WindowManager } from "@bindings/services";
+import { Connection, Preferences, WindowManager } from "@bindings/services";
 import i18next from "@/lib/i18n";
 import { errorDialogFor } from "@/lib/errors.ts";
 
@@ -50,6 +50,7 @@ async function runSsoLogin(
         profileId: string;
     },
     state: SsoState,
+    deviceName: string,
     signal?: AbortSignal,
 ): Promise<void> {
     const uri = result.verificationUriComplete || result.verificationUri;
@@ -61,7 +62,7 @@ async function runSsoLogin(
     // suspended, so a frontend-driven Up (a promise continuation) would not
     // fire until the user woke the window (e.g. hovering the tray icon).
     const waitPromise = Connection.WaitSSOLoginAndUp(
-        { userCode: result.userCode, hostname: "", profileId: result.profileId },
+        { userCode: result.userCode, hostname: deviceName, profileId: result.profileId },
         { profileName: "", username: "" },
     );
 
@@ -88,13 +89,15 @@ export async function startConnection(onSettled?: () => void, signal?: AbortSign
     let connectError: unknown;
 
     try {
+        const { deviceName = "" } = await Preferences.Get();
+        if (signal?.aborted) throw new DOMException("aborted", "AbortError");
         const result = await Connection.Login({
             profileName: "",
             username: "",
             managementUrl: "",
             setupKey: "",
             preSharedKey: "",
-            hostname: "",
+            hostname: deviceName,
             hint: "",
         });
 
@@ -102,7 +105,7 @@ export async function startConnection(onSettled?: () => void, signal?: AbortSign
 
         if (!state.cancelled && result.needsSsoLogin) {
             // runSsoLogin brings the connection up in Go once SSO completes.
-            await runSsoLogin(result, state, signal);
+            await runSsoLogin(result, state, deviceName, signal);
         } else {
             if (!state.cancelled && signal?.aborted) state.cancelled = true;
             if (!state.cancelled) {

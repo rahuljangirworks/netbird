@@ -16,12 +16,12 @@
   hence one action per path.
 -->
 <policyconfig>
-  <vendor>NetBird</vendor>
-  <vendor_url>https://netbird.io</vendor_url>
+  <vendor>Rahul VPN</vendor>
+  <vendor_url>https://github.com/rahuljangirworks/netbird</vendor_url>
 
   <action id="io.netbird.settings.apply-privileged">
-    <description>Change privileged NetBird settings</description>
-    <message>Authentication is required to change NetBird settings that grant SSH access to this computer.</message>
+    <description>Change privileged Rahul VPN settings</description>
+    <message>Authentication is required to change Rahul VPN settings that grant SSH access to this computer.</message>
     <icon_name>netbird</icon_name>
     <defaults>
       <allow_any>auth_admin</allow_any>
@@ -33,8 +33,8 @@
   </action>
 
   <action id="io.netbird.settings.apply-privileged-local">
-    <description>Change privileged NetBird settings</description>
-    <message>Authentication is required to change NetBird settings that grant SSH access to this computer.</message>
+    <description>Change privileged Rahul VPN settings</description>
+    <message>Authentication is required to change Rahul VPN settings that grant SSH access to this computer.</message>
     <icon_name>netbird</icon_name>
     <defaults>
       <allow_any>auth_admin</allow_any>

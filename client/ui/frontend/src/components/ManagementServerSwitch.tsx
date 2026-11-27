@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import netbirdLogo from "@/assets/logos/netbird.svg";
+import { Shield } from "lucide-react";
 import { SwitchItem } from "@/components/switches/SwitchItem";
 import { SwitchItemGroup } from "@/components/switches/SwitchItemGroup";
 import { ManagementMode } from "@/hooks/useManagementUrl.ts";
@@ -21,13 +21,8 @@ export const ManagementServerSwitch = ({ value, onChange, fullWidth = false }: P
             aria-label={t("settings.general.management.label")}
             className={fullWidth ? "w-full" : undefined}
         >
-            <SwitchItem value={ManagementMode.Cloud} className={itemClass}>
-                <img
-                    src={netbirdLogo}
-                    alt={""}
-                    aria-hidden={"true"}
-                    className={"aspect-31/23 h-[0.8rem] shrink-0"}
-                />
+            <SwitchItem value={ManagementMode.RahulVpn} className={itemClass}>
+                <Shield aria-hidden="true" className="h-4 w-4 shrink-0" />
                 {t("settings.general.management.cloud")}
             </SwitchItem>
             <SwitchItem value={ManagementMode.SelfHosted} className={itemClass}>

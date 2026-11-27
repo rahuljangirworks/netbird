@@ -4,6 +4,7 @@ package services
 
 import (
 	"net/url"
+	"runtime"
 	"strconv"
 	"strings"
 	"sync"
@@ -319,6 +320,9 @@ func settingsWindowURL(tab string) string {
 }
 
 func (s *WindowManager) newSettingsWindow(tab string) *application.WebviewWindow {
+	if runtime.GOOS == "linux" {
+		s.hideOtherWindows(windowSettings)
+	}
 	a := CurrentAppearance()
 	w := s.app.Window.NewWithOptions(application.WebviewWindowOptions{
 		Name:                windowSettings,
@@ -341,6 +345,9 @@ func (s *WindowManager) newSettingsWindow(tab string) *application.WebviewWindow
 		s.settings = nil
 		s.forgetWindowLocked(w)
 		s.mu.Unlock()
+		if runtime.GOOS == "linux" {
+			s.restoreHiddenWindows(windowSettings)
+		}
 	})
 	s.armReady(w)
 	return w
@@ -368,6 +375,18 @@ func (s *WindowManager) OpenSettings(tab string) {
 		}
 		s.showWhenReady(w)
 	})
+}
+
+// ShowExistingSettings keeps launcher and tray activation on the open Linux settings window.
+func (s *WindowManager) ShowExistingSettings() bool {
+	s.mu.Lock()
+	w := s.settings
+	s.mu.Unlock()
+	if w == nil {
+		return false
+	}
+	s.showWhenReady(w)
+	return true
 }
 
 // OpenBrowserLogin shows the SSO popup, creating it on first use.

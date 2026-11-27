@@ -1,10 +1,10 @@
 [Desktop Entry]
-Name=NetBird
-Comment=NetBird desktop client
-Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=1 /usr/bin/netbird-ui
+Name=Rahul VPN
+Comment=Private mesh VPN desktop client
+Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=1 /usr/bin/netbird-ui --show-window
 Icon=netbird
 Type=Application
 Terminal=false
 Categories=Utility;
-Keywords=netbird;
-StartupWMClass=org.wails.netbird
+Keywords=VPN;Rahul;
+StartupWMClass=netbird

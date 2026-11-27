@@ -18,7 +18,6 @@ import (
 	"github.com/netbirdio/netbird/client/ui/i18n"
 	"github.com/netbirdio/netbird/client/ui/preferences"
 	"github.com/netbirdio/netbird/client/ui/services"
-	"github.com/netbirdio/netbird/version"
 )
 
 // Notification IDs are OS dedup keys that coalesce duplicate toasts;
@@ -33,8 +32,9 @@ const (
 
 	quitDownTimeout = 5 * time.Second
 
-	urlGitHubRepo = "https://github.com/netbirdio/netbird"
-	urlDocs       = "https://docs.netbird.io"
+	urlGitHubRepo = "https://github.com/rahuljangirworks/netbird"
+	urlDocs       = urlGitHubRepo + "#readme"
+	urlReleases   = urlGitHubRepo + "/releases"
 )
 
 // TrayServices bundles the services the tray menu needs, grouped so NewTray
@@ -85,7 +85,6 @@ type Tray struct {
 	profileSubmenuItem *application.MenuItem
 	profileEmailItem   *application.MenuItem
 	settingsItem       *application.MenuItem
-	daemonVersionItem  *application.MenuItem
 
 	updater *trayUpdater
 
@@ -245,6 +244,9 @@ func (t *Tray) ShowWindow() {
 		w.Focus()
 		return
 	}
+	if runtime.GOOS == "linux" && t.svc.WindowManager.ShowExistingSettings() {
+		return
+	}
 	// Route through WindowManager so the main window is centered on first
 	// show — minimal WMs (fluxbox, the XEmbed tray path) otherwise drop it in
 	// the top-left corner.
@@ -335,7 +337,6 @@ func (t *Tray) relayoutMenu() {
 	t.statusMu.Lock()
 	connected := t.connected
 	lastStatus := t.lastStatus
-	daemonVersion := t.lastDaemonVersion
 	t.statusMu.Unlock()
 
 	t.sessionMu.Lock()
@@ -384,9 +385,7 @@ func (t *Tray) relayoutMenu() {
 	if t.profileSubmenuItem != nil {
 		t.profileSubmenuItem.SetEnabled(!daemonUnavailable && !disableProfiles)
 	}
-	if daemonVersion != "" && t.daemonVersionItem != nil {
-		t.daemonVersionItem.SetLabel(t.loc.T("tray.menu.daemonVersion", "version", daemonVersion))
-	}
+
 	if t.updater != nil {
 		t.updater.applyLanguage()
 	}
@@ -478,14 +477,10 @@ func (t *Tray) buildMenu() *application.Menu {
 		t.svc.WindowManager.OpenSettings("troubleshooting")
 	})
 	about.AddSeparator()
-	about.Add(t.loc.T("tray.menu.guiVersion", "version", version.NetbirdVersion())).SetEnabled(false)
-	t.daemonVersionItem = about.Add(t.loc.T("tray.menu.daemonVersion", "version", t.loc.T("tray.menu.versionUnknown"))).SetEnabled(false)
-	// trayUpdater rewrites the label between downloadLatest (opt-in) and
-	// installVersion (enforced) and drives the click.
-	updateItem := about.Add(t.loc.T("tray.menu.downloadLatest")).
-		OnClick(func(*application.Context) { t.updater.handleClick() })
-	updateItem.SetHidden(true)
-	t.updater.attach(updateItem)
+	about.Add(t.loc.T("settings.about.rahulVersion", "version", services.DesktopVersion)).SetEnabled(false)
+	about.Add(t.loc.T("settings.about.rahulReleases")).OnClick(func(*application.Context) {
+		_ = t.app.Browser.OpenURL(urlReleases)
+	})
 
 	menu.AddSeparator()
 	menu.Add(t.loc.T("tray.menu.quit")).

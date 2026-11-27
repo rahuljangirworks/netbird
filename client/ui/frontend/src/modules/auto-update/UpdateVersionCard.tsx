@@ -1,3 +1,4 @@
+import { RAHUL_VPN_RELEASES } from "@/lib/rahulVpn";
 import { type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { Browser } from "@wailsio/runtime";
@@ -7,7 +8,7 @@ import { Button } from "@/components/buttons/Button";
 import { useClientVersion } from "@/contexts/ClientVersionContext";
 import { cn } from "@/lib/cn";
 
-const GITHUB_RELEASES = "https://github.com/netbirdio/netbird/releases/latest";
+const GITHUB_RELEASES = RAHUL_VPN_RELEASES;
 
 function openUrl(url: string) {
     Browser.OpenURL(url).catch(() => {
@@ -34,7 +35,7 @@ export function UpdateVersionCard() {
                 <div>
                     <Title>{t(titleKey, { version: updateVersion })}</Title>
                     <Link
-                        url={`https://github.com/netbirdio/netbird/releases/tag/v${updateVersion}`}
+                        url={RAHUL_VPN_RELEASES}
                     >
                         {t("update.card.whatsNew")}
                     </Link>

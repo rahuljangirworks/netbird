@@ -3,15 +3,20 @@ import { useTranslation } from "react-i18next";
 import { useSettings } from "@/contexts/SettingsContext.tsx";
 import { useConfirm } from "@/contexts/DialogContext.tsx";
 
-export const CLOUD_MANAGEMENT_URL = "https://api.netbird.io:443";
-const CLOUD_MANAGEMENT_URLS = new Set([
-    CLOUD_MANAGEMENT_URL,
-    "https://api.wiretrustee.com:443", // legacy cloud endpoint
+import { RAHUL_VPN_SERVER } from "@/lib/rahulVpn";
+export { RAHUL_VPN_SERVER } from "@/lib/rahulVpn";
+
+// Recognize the stock daemon's initial URL without writing to any existing profile.
+const DEFAULT_MANAGEMENT_URLS = new Set([
+    RAHUL_VPN_SERVER,
+    "https://vpn.rahuljangir.work",
+    "https://api.netbird.io:443",
+    "https://api.wiretrustee.com:443",
 ]);
 
-export function isNetbirdCloud(url: string): boolean {
-    if (!url || url.trim() === "") return true;
-    return CLOUD_MANAGEMENT_URLS.has(url);
+export function isDefaultManagement(url: string): boolean {
+    const normalized = url?.trim().replace(/\/$/, "");
+    return !normalized || DEFAULT_MANAGEMENT_URLS.has(normalized);
 }
 
 // Matches http(s)://host[:port][/path][?query][#fragment]; host = domain, localhost, or IPv4.
@@ -59,12 +64,12 @@ export async function checkManagementUrlReachable(
 }
 
 export enum ManagementMode {
-    Cloud = "cloud",
+    RahulVpn = "rahul-vpn",
     SelfHosted = "selfhosted",
 }
 
 function modeFromUrl(url: string): ManagementMode {
-    return isNetbirdCloud(url) ? ManagementMode.Cloud : ManagementMode.SelfHosted;
+    return isDefaultManagement(url) ? ManagementMode.RahulVpn : ManagementMode.SelfHosted;
 }
 
 export function useManagementUrl() {
@@ -73,14 +78,14 @@ export function useManagementUrl() {
     const { config, saveField } = useSettings();
     const [modeState, setModeState] = useState<ManagementMode>(modeFromUrl(config.managementUrl));
     const [url, setUrl] = useState(
-        isNetbirdCloud(config.managementUrl) ? "" : config.managementUrl,
+        isDefaultManagement(config.managementUrl) ? "" : config.managementUrl,
     );
     const [checking, setChecking] = useState(false);
     const [unreachable, setUnreachable] = useState(false);
 
     useEffect(() => {
         setModeState(modeFromUrl(config.managementUrl));
-        if (!isNetbirdCloud(config.managementUrl)) {
+        if (!isDefaultManagement(config.managementUrl)) {
             setUrl(config.managementUrl);
         }
     }, [config.managementUrl]);
@@ -90,15 +95,15 @@ export function useManagementUrl() {
     }, [url, modeState]);
 
     const setMode = async (next: ManagementMode) => {
-        if (next === ManagementMode.Cloud && !isNetbirdCloud(config.managementUrl)) {
+        if (next === ManagementMode.RahulVpn && !isDefaultManagement(config.managementUrl)) {
             const ok = await confirm({
                 title: t("settings.general.management.switchCloudTitle"),
                 description: t("settings.general.management.switchCloudMessage"),
                 confirmLabel: t("settings.general.management.switchCloudConfirm"),
             });
             if (!ok) return;
-            setModeState(ManagementMode.Cloud);
-            saveField("managementUrl", CLOUD_MANAGEMENT_URL).catch((err: unknown) =>
+            setModeState(ManagementMode.RahulVpn);
+            saveField("managementUrl", RAHUL_VPN_SERVER).catch((err: unknown) =>
                 console.error("save managementUrl failed", err),
             );
             return;
@@ -108,11 +113,11 @@ export function useManagementUrl() {
 
     const normalizedUrl = normalizeManagementUrl(url);
     const urlValid = isValidManagementUrl(url);
-    const targetUrl = modeState === ManagementMode.Cloud ? CLOUD_MANAGEMENT_URL : normalizedUrl;
+    const targetUrl = modeState === ManagementMode.RahulVpn ? RAHUL_VPN_SERVER : normalizedUrl;
     const dirty = targetUrl !== config.managementUrl;
     const showError = modeState === ManagementMode.SelfHosted && url.trim() !== "" && !urlValid;
-    const canSave = dirty && (modeState === ManagementMode.Cloud || urlValid);
-    const displayUrl = modeState === ManagementMode.Cloud ? CLOUD_MANAGEMENT_URL : url;
+    const canSave = dirty && (modeState === ManagementMode.RahulVpn || urlValid);
+    const displayUrl = modeState === ManagementMode.RahulVpn ? RAHUL_VPN_SERVER : url;
 
     const save = async () => {
         if (modeState === ManagementMode.SelfHosted && !unreachable) {

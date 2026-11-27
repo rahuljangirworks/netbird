@@ -89,7 +89,7 @@ func main() {
 		os.Exit(runPrivilegedSettings(os.Args[1:]))
 	}
 
-	daemonAddr, userSetLogFile := parseFlagsAndInitLog()
+	daemonAddr, userSetLogFile, showWindow := parseFlagsAndInitLog()
 	conn := NewConn(daemonAddr)
 
 	// Without --log-file, the GUI manages a gui-client.log that follows the
@@ -105,10 +105,10 @@ func main() {
 		}
 	})
 
-	// updater.Holder owns the typed update State; DaemonFeed feeds it and the
-	// Update service is a thin Wails-bound facade over it plus the install RPCs.
+	// The branded Fedora UI uses RPM updates. Keep the binding for compatibility
+	// without forwarding stock engine update events to the desktop.
 	updaterHolder := updater.NewHolder(app.Event)
-	daemonFeed := services.NewDaemonFeed(conn, app.Event, updaterHolder, debugLog)
+	daemonFeed := services.NewDaemonFeed(conn, app.Event, nil, debugLog)
 	notifier := newNotifier()
 	compat := services.NewCompat(conn)
 	// macOS shows no toast until permission is requested. Run it after
@@ -170,6 +170,10 @@ func main() {
 	if !prefStore.Get().OnboardingCompleted {
 		app.Event.OnApplicationEvent(events.Common.ApplicationStarted, func(*application.ApplicationEvent) {
 			windowManager.OpenWelcome()
+		})
+	} else if showWindow {
+		app.Event.OnApplicationEvent(events.Common.ApplicationStarted, func(*application.ApplicationEvent) {
+			windowManager.ShowMain()
 		})
 	}
 
@@ -241,11 +245,12 @@ func requestNotificationAuthorization(notifier *Notifier) {
 // daemon-driven gui-client.log. The flag default is empty (not "console") so
 // "no flag" and an explicit "--log-file console" stay distinguishable; empty
 // falls back to console for InitLog.
-func parseFlagsAndInitLog() (string, bool) {
+func parseFlagsAndInitLog() (string, bool, bool) {
 	daemonAddr := flag.String("daemon-addr", DaemonAddr(), "Daemon gRPC address: unix:///path, npipe://name or tcp://host:port (deprecated)")
 	logFiles := &stringList{}
 	flag.Var(logFiles, "log-file", "Log destination. Repeat to log to multiple targets at once, e.g. `--log-file console --log-file Y:/netbird-ui.log`. Each value is one of: console, syslog, or a file path. File destinations are rotated by lumberjack (same as the daemon). Defaults to console. Passing any value disables the daemon-debug-driven gui-client.log.")
 	logLevel := flag.String("log-level", "info", "Log level: trace|debug|info|warn|error.")
+	showWindow := flag.Bool("show-window", false, "Open the main window on launch after onboarding")
 	flag.Parse()
 
 	userSetLogFile := len(logFiles.values) > 0
@@ -257,7 +262,7 @@ func parseFlagsAndInitLog() (string, bool) {
 	if err := util.InitLog(*logLevel, targets...); err != nil {
 		log.Fatalf("init log: %v", err)
 	}
-	return *daemonAddr, userSetLogFile
+	return *daemonAddr, userSetLogFile, *showWindow
 }
 
 // newApplication constructs the Wails application. onSecondInstance fires when
@@ -279,8 +284,8 @@ func newApplication(onSecondInstance func()) *application.App {
 		// installer pre-populates with the toast activator CLSID; otherwise
 		// toasts show under a different identity and the MSI's CustomActivator
 		// value is orphaned.
-		Name:        "NetBird",
-		Description: "NetBird desktop client",
+		Name:        "Rahul VPN",
+		Description: "Rahul VPN desktop client",
 		Icon:        appIcon,
 		Assets: application.AssetOptions{
 			Handler: application.AssetFileServerFS(assets),
@@ -360,7 +365,7 @@ func newMainWindow(app *application.App, prefStore *preferences.Store, wm *servi
 	appearance := services.CurrentAppearance()
 	window := app.Window.NewWithOptions(application.WebviewWindowOptions{
 		Name:   "main",
-		Title:  "NetBird",
+		Title:  "Rahul VPN",
 		Width:  initialWidth,
 		Height: services.WindowHeight,
 		// Center on first show; minimal WMs (fluxbox, the XEmbed tray path)

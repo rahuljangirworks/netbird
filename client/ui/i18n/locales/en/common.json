@@ -1,6 +1,6 @@
 {
     "tray.tooltip": {
-        "message": "NetBird",
+        "message": "Rahul VPN",
         "description": "Hover tooltip on the system-tray / menu-bar icon. Brand name — do not translate."
     },
     "tray.status.disconnected": {
@@ -72,7 +72,7 @@
         "description": "Duration fragment for several days. {count} is the number of days; keep {count}."
     },
     "tray.menu.open": {
-        "message": "Open NetBird",
+        "message": "Open Rahul VPN",
         "description": "Tray menu item that opens the main NetBird window. Keep short."
     },
     "tray.menu.connect": {
@@ -144,7 +144,7 @@
         "description": "Placeholder shown in version rows when the version can't be determined. It is an em dash — leave as-is."
     },
     "tray.menu.quit": {
-        "message": "Quit NetBird",
+        "message": "Quit Rahul VPN",
         "description": "Tray menu item that fully exits the app and removes the tray icon. Keep short."
     },
     "notify.daemonOutdated.title": {
@@ -156,11 +156,11 @@
         "description": "Body of the desktop notification telling the user to upgrade the daemon."
     },
     "notify.update.title": {
-        "message": "NetBird update available",
+        "message": "Rahul VPN update available",
         "description": "Title of the OS desktop notification shown when an app update is available."
     },
     "notify.update.body": {
-        "message": "NetBird {version} is available.",
+        "message": "Rahul VPN {version} is available.",
         "description": "Body of the update-available desktop notification. {version} is the new version number; keep it."
     },
     "notify.update.enforcedSuffix": {
@@ -188,11 +188,11 @@
         "description": "Error notification shown when updating the exit node failed. {name} is the exit node name; keep it."
     },
     "notify.sessionExpired.title": {
-        "message": "NetBird session expired",
+        "message": "Rahul VPN session expired",
         "description": "Title of the desktop notification shown when the session has expired."
     },
     "notify.sessionExpired.body": {
-        "message": "Your NetBird session has expired. Please log in again.",
+        "message": "Your Rahul VPN session has expired. Please log in again.",
         "description": "Body of the session-expired desktop notification."
     },
     "notify.sessionWarning.title": {
@@ -200,11 +200,11 @@
         "description": "Title of the desktop notification warning that the session will expire soon."
     },
     "notify.sessionWarning.body": {
-        "message": "Your NetBird session expires in {remaining}. Click Extend now to renew.",
+        "message": "Your Rahul VPN session expires in {remaining}. Click Extend now to renew.",
         "description": "Body of the session-expiry warning notification. {remaining} is a human-readable duration (see tray.session.unit.*); keep it. 'Extend now' refers to the action button notify.sessionWarning.extend."
     },
     "notify.sessionWarning.bodyGeneric": {
-        "message": "Your NetBird session is about to expire. Click Extend now to renew.",
+        "message": "Your Rahul VPN session is about to expire. Click Extend now to renew.",
         "description": "Generic session-expiry warning body used when the exact remaining time isn't known."
     },
     "notify.sessionWarning.extend": {
@@ -216,11 +216,11 @@
         "description": "Action button on the session-expiry notification that dismisses it. Keep short."
     },
     "notify.sessionWarning.failed": {
-        "message": "Failed to extend NetBird session",
+        "message": "Failed to extend Rahul VPN session",
         "description": "Notification shown when renewing the session failed."
     },
     "notify.sessionWarning.successTitle": {
-        "message": "NetBird session extended",
+        "message": "Rahul VPN session extended",
         "description": "Title of the notification confirming the session was renewed."
     },
     "notify.sessionWarning.successBody": {
@@ -236,11 +236,11 @@
         "description": "Body explaining the server sent an invalid session deadline and the user must sign in again."
     },
     "notify.mdm.policyApplied.title": {
-        "message": "NetBird settings updated",
+        "message": "Rahul VPN settings updated",
         "description": "Title of the desktop notification shown when an MDM (IT-managed) policy changed the daemon configuration at runtime."
     },
     "notify.mdm.policyApplied.body": {
-        "message": "Your NetBird configuration was updated by your IT policy.",
+        "message": "Your Rahul VPN configuration was updated by your IT policy.",
         "description": "Body of the MDM policy-applied notification, telling the user their settings were changed by their organization's device-management policy."
     },
     "common.cancel": {
@@ -304,7 +304,7 @@
         "description": "Generic loading indicator text. Ends with an ellipsis."
     },
     "common.netbird": {
-        "message": "NetBird",
+        "message": "Rahul VPN",
         "description": "The product name. Brand — do not translate."
     },
     "common.noResults.title": {
@@ -320,7 +320,7 @@
         "description": "Title of the placeholder shown on data screens while disconnected."
     },
     "notConnected.description": {
-        "message": "Connect to NetBird first to view detailed information about your peers, network resources, and exit nodes.",
+        "message": "Connect to Rahul VPN first to view detailed information about your peers, network resources, and exit nodes.",
         "description": "Body explaining the user must connect to NetBird first to see peer, resource, and exit-node details."
     },
     "connect.status.disconnected": {
@@ -472,7 +472,7 @@
         "description": "Validation message shown when the profile name is empty. The examples (work, home) may be localized."
     },
     "profile.dialog.managementHelp": {
-        "message": "Use NetBird Cloud or your own server.",
+        "message": "Use Rahul VPN or your own server.",
         "description": "Helper text noting the profile can use NetBird Cloud or a self-hosted server."
     },
     "profile.dialog.urlUnreachable": {
@@ -504,7 +504,7 @@
         "description": "Accessibility label for the header's profile selector button."
     },
     "connect.toggle.label": {
-        "message": "Toggle NetBird connection",
+        "message": "Toggle Rahul VPN connection",
         "description": "Accessibility label for the large connect/disconnect toggle on the main page."
     },
     "connect.localIp.label": {
@@ -632,7 +632,7 @@
         "description": "Section heading on the Profiles settings tab."
     },
     "settings.profiles.intro": {
-        "message": "Keep separate NetBird identities side by side, for example work and personal accounts, or different management servers. Add, deregister, or delete profiles below.",
+        "message": "Keep separate Rahul VPN identities side by side, for example work and personal accounts, or different management servers. Add, deregister, or delete profiles below.",
         "description": "Intro paragraph on the Profiles settings tab explaining what profiles are for."
     },
     "settings.profiles.addProfile": {
@@ -648,7 +648,7 @@
         "description": "Title of the empty state when there are no profiles."
     },
     "settings.profiles.emptyDescription": {
-        "message": "Create a profile to connect to a NetBird management server.",
+        "message": "Create a profile to connect to a Rahul VPN management server.",
         "description": "Body of the no-profiles empty state."
     },
     "settings.error.loadTitle": {
@@ -728,11 +728,11 @@
         "description": "Helper text for the desktop-notifications toggle."
     },
     "settings.general.autostart.label": {
-        "message": "Launch NetBird UI at Login",
+        "message": "Launch Rahul VPN UI at Login",
         "description": "Toggle label: launch the NetBird UI at login."
     },
     "settings.general.autostart.help": {
-        "message": "Start the NetBird interface automatically when you log in. This affects the graphical interface only, not the background service.",
+        "message": "Start the Rahul VPN interface automatically when you log in. This affects the graphical interface only, not the background service.",
         "description": "Helper text clarifying autostart affects only the UI, not the background service."
     },
     "settings.general.autostart.errorTitle": {
@@ -744,7 +744,7 @@
         "description": "Toggle label: keep the VPN connection up after quitting the UI."
     },
     "settings.general.keepConnectedOnQuit.help": {
-        "message": "The connection stays up in the background after you close NetBird. It only stops when you disconnect it yourself.",
+        "message": "The connection stays up in the background after you close Rahul VPN. It only stops when you disconnect it yourself.",
         "description": "Helper text for the stay-connected-after-quitting toggle."
     },
     "settings.general.language.label": {
@@ -752,7 +752,7 @@
         "description": "Label for the display-language picker."
     },
     "settings.general.language.help": {
-        "message": "Choose the language for the NetBird interface.",
+        "message": "Choose the language for the Rahul VPN interface.",
         "description": "Helper text for the language picker."
     },
     "settings.general.language.search": {
@@ -788,23 +788,23 @@
         "description": "Label for the management-server selector."
     },
     "settings.general.management.help": {
-        "message": "Connect to NetBird Cloud or your own self-hosted management server. Changes will reconnect the client.",
+        "message": "Connect to Rahul VPN or specify a custom server. Changing servers reconnects the client.",
         "description": "Helper text explaining Cloud vs self-hosted management server; warns that changes reconnect the client."
     },
     "settings.general.management.cloud": {
-        "message": "Cloud",
+        "message": "Rahul VPN",
         "description": "Option label for using NetBird Cloud as the management server."
     },
     "settings.general.management.selfHosted": {
-        "message": "Self-hosted",
+        "message": "Custom server",
         "description": "Option label for using a self-hosted management server. 'Self-hosted' is a common technical term."
     },
     "settings.general.management.urlPlaceholder": {
-        "message": "https://netbird.selfhosted.com:443",
+        "message": "https://vpn.rahuljangir.work:443",
         "description": "Example URL placeholder for the self-hosted server field. It is a sample URL — do not translate the URL itself."
     },
     "settings.general.management.urlError": {
-        "message": "Please enter a valid URL, e.g., https://netbird.selfhosted.com:443",
+        "message": "Enter a valid server URL, such as https://vpn.rahuljangir.work:443.",
         "description": "Validation message for an invalid management-server URL. The example URL stays as-is."
     },
     "settings.general.management.urlUnreachable": {
@@ -812,15 +812,15 @@
         "description": "Soft warning when the management URL couldn't be reached; the user may save anyway."
     },
     "settings.general.management.switchCloudTitle": {
-        "message": "Switch to NetBird Cloud?",
+        "message": "Switch to Rahul VPN?",
         "description": "Confirmation-dialog title for switching to NetBird Cloud."
     },
     "settings.general.management.switchCloudMessage": {
-        "message": "This disconnects your self-hosted server.\nYou may need to log in again.",
+        "message": "This disconnects the current server. Sign in again if prompted.",
         "description": "Confirmation body warning the self-hosted server will be disconnected. Contains a line break (\\n) — keep it."
     },
     "settings.general.management.switchCloudConfirm": {
-        "message": "Switch to Cloud",
+        "message": "Switch to Rahul VPN",
         "description": "Confirm button for switching to Cloud. Keep short."
     },
     "settings.network.section.connectivity": {
@@ -844,7 +844,7 @@
         "description": "Toggle label: enable DNS. 'DNS' — keep acronym."
     },
     "settings.network.dns.help": {
-        "message": "Apply NetBird-managed DNS settings to the host resolver.",
+        "message": "Apply Rahul VPN-managed DNS settings to the host resolver.",
         "description": "Helper text for the enable-DNS toggle."
     },
     "settings.network.clientRoutes.label": {
@@ -868,7 +868,7 @@
         "description": "Toggle label: enable IPv6. 'IPv6' — keep as-is."
     },
     "settings.network.ipv6.help": {
-        "message": "Use IPv6 addressing for the NetBird overlay network.",
+        "message": "Use IPv6 addressing for the Rahul VPN overlay network.",
         "description": "Helper text for the IPv6 toggle."
     },
     "settings.security.section.firewall": {
@@ -1072,11 +1072,11 @@
         "description": "Helper text listing the system info included (OS, kernel, interfaces, routing tables)."
     },
     "settings.troubleshooting.upload.label": {
-        "message": "Upload Bundle to NetBird Servers",
+        "message": "Upload Bundle to Rahul VPN Servers",
         "description": "Toggle label: upload the bundle to NetBird servers."
     },
     "settings.troubleshooting.upload.help": {
-        "message": "Returns an upload key to share with NetBird support.",
+        "message": "Returns an upload key to share with Rahul VPN support.",
         "description": "Helper text for uploading the bundle."
     },
     "settings.troubleshooting.trace.label": {
@@ -1120,7 +1120,7 @@
         "description": "Button to create the debug bundle. Keep short."
     },
     "settings.troubleshooting.progress.description": {
-        "message": "Collecting logs, system details, and connection state. This usually takes a moment. You can keep using NetBird or close Settings while it finishes.",
+        "message": "Collecting logs, system details, and connection state. This usually takes a moment. You can keep using Rahul VPN or close Settings while it finishes.",
         "description": "Status text shown while the debug bundle is being collected; reassures the user they can keep using NetBird or close Settings meanwhile."
     },
     "settings.troubleshooting.cancelling": {
@@ -1136,11 +1136,11 @@
         "description": "Title shown when the bundle was saved locally (not uploaded)."
     },
     "settings.troubleshooting.done.uploadedDescription": {
-        "message": "Share the upload key below with <docs>NetBird support</docs>. A local copy was also saved on your device.",
+        "message": "Share the upload key below with <docs>Rahul VPN support</docs>. A local copy was also saved on your device.",
         "description": "Body after upload, telling the user to share the upload key with support. '<docs>…</docs>' wraps the inline link to the NetBird support docs — keep the tags exactly and wrap the phrase that means 'NetBird support'."
     },
     "settings.troubleshooting.done.savedDescription": {
-        "message": "Your debug bundle has been saved locally.",
+        "message": "The diagnostic bundle was saved on this device.",
         "description": "Body shown when the bundle was only saved locally."
     },
     "settings.troubleshooting.done.copyKey": {
@@ -1164,7 +1164,7 @@
         "description": "Shown when upload failed (no specific reason) but the bundle was saved locally."
     },
     "settings.troubleshooting.stage.reconnecting": {
-        "message": "Reconnecting NetBird…",
+        "message": "Reconnecting Rahul VPN…",
         "description": "Progress stage: reconnecting NetBird. Ends with an ellipsis."
     },
     "settings.troubleshooting.stage.capturing": {
@@ -1176,13 +1176,26 @@
         "description": "Progress stage: generating the debug bundle. Ends with an ellipsis."
     },
     "settings.troubleshooting.stage.uploading": {
-        "message": "Uploading to NetBird…",
+        "message": "Uploading to Rahul VPN…",
         "description": "Progress stage: uploading to NetBird. Ends with an ellipsis."
     },
     "settings.troubleshooting.stage.cancelling": {
         "message": "Canceling…",
         "description": "Progress stage: cancelling. Ends with an ellipsis."
     },
+    "settings.pilot.title": {"message": "Device and connection"},
+    "settings.pilot.deviceName": {"message": "Device name"},
+    "settings.pilot.deviceHelp": {"message": "Used for sign-in from this desktop app. Leave blank to use the computer name."},
+    "settings.pilot.invalidName": {"message": "Use 1–63 letters, digits or hyphens. Start and end with a letter or digit."},
+    "settings.pilot.networkTitle": {"message": "Peer-only preset"},
+    "settings.pilot.networkHelp": {"message": "Turns off VPN DNS, client routes, route sharing and automatic connection for this profile."},
+    "settings.pilot.apply": {"message": "Apply preset"},
+    "settings.pilot.applied": {"message": "Preset applied"},
+    "settings.about.rahulVersion": {"message": "Version {version}"},
+    "settings.about.rahulUpdates": {"message": "Rahul VPN desktop updates are installed from its Fedora RPM."},
+    "settings.about.rahulReleases": {"message": "Rahul VPN releases"},
+    "settings.about.rahulSource": {"message": "Rahul VPN source"},
+    "settings.about.rahulLicense": {"message": "Open source license"},
     "settings.about.client": {
         "message": "NetBird Client v{version}",
         "description": "About tab: client product name and version. {version} is a version number; keep it. 'NetBird Client' — keep brand."
@@ -1420,7 +1433,7 @@
         "description": "OS window-chrome title for the update / install window."
     },
     "window.title.welcome": {
-        "message": "Welcome to NetBird",
+        "message": "Welcome to Rahul VPN",
         "description": "OS window-chrome title for the first-launch welcome window. 'NetBird' — brand."
     },
     "window.title.error": {
@@ -1428,19 +1441,19 @@
         "description": "OS window-chrome title for the error window."
     },
     "welcome.title": {
-        "message": "Look for NetBird in your tray",
+        "message": "Look for Rahul VPN in your tray",
         "description": "Heading on the first onboarding step, pointing the user to the tray icon. Shown on Windows and Linux; macOS uses welcome.titleMac."
     },
     "welcome.titleMac": {
-        "message": "Look for NetBird in your menu bar",
+        "message": "Look for Rahul VPN in your menu bar",
         "description": "Heading on the first onboarding step on macOS, pointing the user to the menu bar icon. Use your language's Apple term for the macOS menu bar."
     },
     "welcome.description": {
-        "message": "NetBird lives in your tray. Click the icon to connect, switch profiles, or open settings.",
+        "message": "Rahul VPN lives in your tray. Click the icon to connect, switch profiles, or open settings.",
         "description": "Body of the first onboarding step explaining the tray icon. Shown on Windows and Linux; macOS uses welcome.descriptionMac."
     },
     "welcome.descriptionMac": {
-        "message": "NetBird lives in your menu bar. Click the icon to connect, switch profiles, or open settings.",
+        "message": "Rahul VPN lives in your menu bar. Click the icon to connect, switch profiles, or open settings.",
         "description": "Body of the first onboarding step on macOS explaining the menu bar icon. Use your language's Apple term for the macOS menu bar."
     },
     "welcome.continue": {
@@ -1452,23 +1465,23 @@
         "description": "Button to go back a step in onboarding. Keep short."
     },
     "welcome.management.title": {
-        "message": "Set up NetBird",
+        "message": "Set up Rahul VPN",
         "description": "Heading on the onboarding step for choosing a management server."
     },
     "welcome.management.description": {
-        "message": "Click Continue to get started, or pick Self-hosted if you have your own NetBird server.",
+        "message": "Continue to connect to Rahul VPN, or choose a custom server.",
         "description": "Body of the management step; mentions choosing Self-hosted if the user runs their own server."
     },
     "welcome.management.cloud.title": {
-        "message": "NetBird Cloud",
+        "message": "Rahul VPN",
         "description": "Option title: NetBird Cloud. Brand — do not translate 'NetBird Cloud'."
     },
     "welcome.management.cloud.description": {
-        "message": "Use our hosted service. No setup required.",
+        "message": "Connect to vpn.rahuljangir.work.",
         "description": "Option body for NetBird Cloud (hosted service, no setup required)."
     },
     "welcome.management.selfHosted.title": {
-        "message": "Self-hosted",
+        "message": "Custom server",
         "description": "Option title: Self-hosted."
     },
     "welcome.management.selfHosted.description": {
@@ -1480,7 +1493,7 @@
         "description": "Field label for the management-server URL."
     },
     "welcome.management.urlPlaceholder": {
-        "message": "https://netbird.selfhosted.com:443",
+        "message": "https://vpn.rahuljangir.work:443",
         "description": "Example URL placeholder. Sample URL — do not translate it."
     },
     "welcome.management.urlInvalid": {
@@ -1588,11 +1601,11 @@
         "description": "Peer detail label: Domain."
     },
     "peers.details.netbirdIp": {
-        "message": "NetBird IP",
+        "message": "Rahul VPN IP",
         "description": "Peer detail label: NetBird IP address. 'NetBird' — brand; 'IP' — keep acronym."
     },
     "peers.details.netbirdIpv6": {
-        "message": "NetBird IPv6",
+        "message": "Rahul VPN IPv6",
         "description": "Peer detail label: NetBird IPv6 address. Keep 'NetBird' and 'IPv6'."
     },
     "peers.details.publicKey": {
@@ -1772,7 +1785,7 @@
         "description": "Quick-action button: Disconnect. Keep short."
     },
     "daemon.unavailable.title": {
-        "message": "NetBird Service Is Not Running",
+        "message": "Rahul VPN Service Is Not Running",
         "description": "Title of the overlay shown when the NetBird background service isn't running."
     },
     "daemon.unavailable.description": {
@@ -1784,7 +1797,7 @@
         "description": "Documentation link on the daemon-unavailable overlay."
     },
     "daemon.accessDenied.title": {
-        "message": "No Access to the NetBird Service",
+        "message": "No Access to the Rahul VPN Service",
         "description": "Title of the overlay shown when the NetBird background service is running but refuses this user account."
     },
     "daemon.accessDenied.description": {
@@ -1796,7 +1809,7 @@
         "description": "Title of the overlay shown when the NetBird client (daemon) is too old to drive this UI."
     },
     "daemon.outdated.description": {
-        "message": "The new GUI isn't compatible with the older NetBird client. Update your client to use the new application.",
+        "message": "The new GUI isn't compatible with the older Rahul VPN client. Update your client to use the new application.",
         "description": "Body of the daemon-outdated overlay explaining that the GUI is newer than the client and the client must be updated."
     },
     "daemon.outdated.download": {
@@ -1848,7 +1861,7 @@
         "description": "Generic fallback error message used when no specific error applies."
     },
     "error.elevation_unavailable": {
-        "message": "NetBird could not ask this system for the privileges the change needs. Run this instead:",
+        "message": "Rahul VPN could not ask this system for the privileges the change needs. Run this instead:",
         "description": "Error: this computer has no way to prompt for elevated privileges. Followed by a copyable command that applies the setting from a terminal."
     },
     "error.elevation_failed": {
